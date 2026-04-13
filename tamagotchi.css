@@ -1,0 +1,38 @@
+.tamagotchi-pet {
+    position: fixed;
+    bottom: 10px;
+    width: 64px;
+    height: 64px;
+
+    background: url("https://cdn-icons-png.flaticon.com/512/616/616408.png") no-repeat center;
+    background-size: contain;
+
+    cursor: grab;
+    user-select: none;
+    transition: transform 0.1s;
+}
+
+.tamagotchi-pet.sad {
+    filter: grayscale(100%);
+    transform: scale(0.9);
+}
+
+.tamagotchi-food {
+    position: fixed;
+    bottom: 10px;
+    width: 32px;
+    height: 32px;
+
+    background: url("https://cdn-icons-png.flaticon.com/512/1046/1046784.png") no-repeat center;
+    background-size: contain;
+}
+
+.tamagotchi-feed-btn {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
